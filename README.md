@@ -8,11 +8,11 @@
   * [structure de Mt 1-2](StructureMt1-2.pdf)
 * [**COURS2 : Mt 3-4**](COURS2.pdf)
   * [MEIER sur JB et Jésus](3.MEIER_sur_BAPTEME.pdf) 
-* [COURS3 : Mt 5-7](COURS3.pdf)
-* [COURS4 : Mt 8-9](COURS4.pdf)
+* [**COURS3 : Mt 5-7**](COURS3.pdf)
+* [**COURS4 : Mt 8-9**](COURS4.pdf)
 ## Évangile selon Luc
-* [COURS5 : Lc 1-2](COURS5.pdf)
-* [COURS6 : Lc 4](COURS6.pdf)
+* [**COURS5 : Lc 1-2**](COURS5.pdf)
+* [**COURS6 : Lc 4**](COURS6.pdf)
 * [COURS7 : Lc 7](COURS7.pdf)
 * [COURS8 : Lc 15](COURS8.pdf)
 ## Passion et résurrection
